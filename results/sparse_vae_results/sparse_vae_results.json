@@ -1,0 +1,12 @@
+{
+    "model": "Sparse VAE",
+    "latent_dim": 10,
+    "sparsity_weight": 0.05,
+    "mean_active_dims": 6.952,
+    "mean_hoyer_sparsity": 0.415077633091831,
+    "sap_score": 0.009799999999999975,
+    "mig_score": 0.17267829452241362,
+    "final_recon_loss": 15.446808815002441,
+    "final_kl_loss": 9.477665901184082,
+    "final_sparsity_loss": 7.443360805511475
+}

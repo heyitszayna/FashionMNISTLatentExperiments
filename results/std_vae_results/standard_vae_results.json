@@ -1,0 +1,8 @@
+{
+    "model": "Standard VAE",
+    "latent_dim": 10,
+    "sap_score": 0.008799999999999975,
+    "mig_score": 0.003994868614313751,
+    "final_recon_loss": 15.300435066223145,
+    "final_kl_loss": 8.493592262268066
+}

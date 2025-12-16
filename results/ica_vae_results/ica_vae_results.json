@@ -1,0 +1,18 @@
+{
+    "model": "ICA-VAE",
+    "latent_dim": 10,
+    "original_space": {
+        "sap_score": 0.025999999999999968,
+        "mig_score": 0.054197925362721056
+    },
+    "ica_space": {
+        "sap_score": 0.04139999999999999,
+        "mig_score": 0.10250325855173044
+    },
+    "improvements": {
+        "sap_improvement": 0.015400000000000025,
+        "mig_improvement": 0.04830533318900938
+    },
+    "final_recon_loss": 15.282886505126953,
+    "final_kl_loss": 8.390034675598145
+}
